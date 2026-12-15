@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Deduplication.Bounded" Version="11.0.166" />
-        <PackageReference Include="Soenneker.Dictionaries.Singletons" Version="11.0.172" />
+        <PackageReference Include="Soenneker.Dictionaries.Singletons" Version="11.0.173" />
     </ItemGroup>
 </Project>
